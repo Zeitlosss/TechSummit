@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechSummit 2025 Kayıt Formu</title>
+    <link rel="stylesheet" href="techsummit.css">
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#">Ana Sayfa</a></li>
+            <li><a href="#">Etkinlikler</a></li>
+            <li><a href="#">Bize Ulaşın</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h1>TechSummit 2025 Kayıt</h1>
+        <p class="subtitle">Lütfen bilgilerinizi eksiksiz doldurunuz.</p>
+
+        <form id="registrationForm" onsubmit="return validateForm()">
+            
+            <label for="fullname">Ad Soyad:</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Örn: Ali Yılmaz" required>
+
+            <label for="email">E-posta Adresi:</label>
+            <input type="email" id="email" name="email" placeholder="ornek@email.com" required>
+
+            <label for="country">Katıldığınız Ülke:</label>
+            <select id="country" name="country">
+                <option value="default">Lütfen Seçiniz</option>
+                <option value="tr">Türkiye</option>
+                <option value="us">Amerika Birleşik Devletleri</option>
+                <option value="de">Almanya</option>
+                <option value="uk">İngiltere</option>
+            </select>
+
+            <label>Yemek Tercihi:</label>
+            <div class="option-group">
+                <label><input type="radio" name="meal" value="standard" checked> Standart</label>
+                <label><input type="radio" name="meal" value="vegan"> Vegan</label>
+                <label><input type="radio" name="meal" value="vegetarian"> Vejetaryen</label>
+            </div>
+
+            <label>İlgilendiğiniz Alanlar (En az 1 tane seçiniz):</label>
+            <div class="option-group">
+                <label><input type="checkbox" name="interests" value="backend"> Backend</label>
+                <label><input type="checkbox" name="interests" value="ai"> Yapay Zeka</label>
+                <label><input type="checkbox" name="interests" value="security"> Siber Güvenlik</label>
+                <label><input type="checkbox" name="interests" value="mobile"> Mobil Uygulama</label>
+            </div>
+
+            <label>Kullanım Koşulları:</label>
+            <div class="terms-box">
+                <p><strong>1. Genel Kurallar:</strong> TechSummit 2025 etkinliğine katılarak aşağıdaki kuralları kabul etmiş sayılırsınız.</p>
+                <p><strong>2. Gizlilik:</strong> Kişisel verileriniz KVKK kapsamında korunmaktadır. Üçüncü şahıslarla paylaşılmaz.</p>
+                <p><strong>3. İptal ve İade:</strong> Etkinlikten 7 gün öncesine kadar yapılan iptallerde %50 iade yapılır.</p>
+                <p><strong>4. Davranış Kuralları:</strong> Etkinlik alanında saygılı ve profesyonel davranılması zorunludur.</p>
+            </div>
+            
+            <div class="terms-check-container">
+                <label class="terms-label">
+                    <input type="checkbox" id="terms"> Koşulları okudum ve kabul ediyorum.
+                </label>
+            </div>
+
+            <div id="error-msg"></div>
+
+            <div class="btn-group">
+                <button type="submit">Kaydı Tamamla</button>
+                <button type="reset" onclick="hideError()">Formu Temizle</button>
+            </div>
+        </form>
+    </main>
+
+    <script src="techsummit.js"></script>
+
+</body>
+</html>

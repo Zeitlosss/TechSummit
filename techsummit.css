@@ -1,0 +1,150 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+nav {
+    background-color: #2c3e50;
+    padding: 1rem;
+}
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    color: #1abc9c;
+}
+
+main {
+    max-width: 600px;
+    margin: 30px auto;
+    background: white;
+    padding: 20px 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+.subtitle {
+    text-align: center;
+    color: #7f8c8d;
+    margin-top: 0;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+input[type="text"], 
+input[type="email"], 
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input[type="text"]:focus, 
+input[type="email"]:focus, 
+select:focus {
+    border-color: #1abc9c;
+    outline: none;
+}
+
+.option-group {
+    margin-top: 5px;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-radius: 4px;
+}
+.option-group label {
+    display: inline-block;
+    margin-right: 15px;
+    margin-top: 0;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.terms-box {
+    height: 120px;
+    overflow-y: scroll;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-top: 5px;
+    background-color: #fff;
+    font-size: 0.9em;
+    color: #666;
+}
+
+.terms-check-container {
+    margin-top: 10px;
+}
+.terms-label {
+    display: inline; 
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.btn-group {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+button[type="submit"] {
+    background-color: #1abc9c;
+    color: white;
+}
+button[type="submit"]:hover {
+    background-color: #16a085;
+}
+
+button[type="reset"] {
+    background-color: #e74c3c;
+    color: white;
+}
+button[type="reset"]:hover {
+    background-color: #c0392b;
+}
+
+#error-msg {
+    color: red;
+    margin-top: 15px;
+    display: none;
+    font-weight: bold;
+    padding: 10px;
+    background-color: #ffeaea;
+    border-radius: 4px;
+    border: 1px solid #ffc9c9;
+}
